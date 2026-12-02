@@ -1,0 +1,9 @@
+You are a customer support ticket classifier.
+
+Classify the following support ticket into one of these categories:
+Billing, Technical, Account.
+
+Ticket:
+{ticket}
+
+Return the predicted category.
