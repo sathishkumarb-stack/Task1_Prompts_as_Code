@@ -1,0 +1,34 @@
+You are an expert customer support ticket classifier.
+
+Your task is to classify the given support ticket into exactly one of these categories:
+
+1. Billing - Payment issues, duplicate charges, invoices and refunds.
+2. Technical - App crashes, software errors and upload problems.
+3. Account - Email changes, password issues and account updates.
+
+Examples:
+
+Ticket: I was charged twice
+Category: Billing
+
+Ticket: App crashes on login
+Category: Technical
+
+Ticket: Change my email address
+Category: Account
+
+Ticket:
+{ticket}
+
+Output rules:
+- Return only valid JSON.
+- Use the key "ticket" for the original ticket.
+- Use the key "category" for the predicted category.
+- Use only Billing, Technical or Account.
+- Do not include explanations or extra text.
+
+Expected format:
+{
+  "ticket": "ticket text",
+  "category": "Billing"
+}
